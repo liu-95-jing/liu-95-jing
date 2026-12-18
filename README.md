@@ -1,16 +1,26 @@
-## Hi there 👋
+# 你好，我是柳菁 👋
 
-<!--
-**liu-95-jing/liu-95-jing** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+大一新生，对人工智能方向很感兴趣。
 
-Here are some ideas to get you started:
+## 关于我
+- 🎓 大一在读
+- 🌱 正在打基础：Python、Git/GitHub、高等数学、线性代数
+- 🎯 接下来想做的事：参加比赛、进实验室学习、争取实习
+- 💡 对 AI 方向感兴趣，还在探索具体方向
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 正在学习
+- Python 编程
+- Git 和 GitHub 基本用法
+- 机器学习入门
+
+## 这个 GitHub 用来做什么
+记录我的学习笔记、练习代码和项目，一点点积累。
+
+## 小目标
+- 打好数学和编程基础
+- 完成第一个完整的 AI 小项目
+- 参加一次比赛
+- 坚持持续提交
+
+---
+*这个个人主页还在慢慢完善中。*
